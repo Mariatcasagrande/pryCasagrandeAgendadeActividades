@@ -135,7 +135,6 @@
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "frmActividades";
             this.Text = "Actividades";
-            this.Load += new System.EventHandler(this.frmActividades_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
